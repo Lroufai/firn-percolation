@@ -1,0 +1,57 @@
+{
+ "checks": {
+  "steady theta at 1.5 m (Richards, exact)": [
+   0.0294828121320468,
+   0.029482812151994192
+  ],
+  "capillary barrier arrival day, dz = 0.5 cm": 3.721930988665821
+ },
+ "A. Homogeneous firn | richards": {
+  "arrival_day": 1.4666321033582468,
+  "stored_above_1p2m_at_day10_mm": 11.16116370646159,
+  "outflow_mm": 196.5154884008934,
+  "inflow_mm": 199.97465318724412,
+  "balance_error_mm": -0.02514894295078257,
+  "peak_theta": 0.029550386769210707
+ },
+ "A. Homogeneous firn | gravity": {
+  "arrival_day": 1.4643284390710372,
+  "stored_above_1p2m_at_day10_mm": 11.340919483883203,
+  "outflow_mm": 196.57539621095444,
+  "inflow_mm": 199.98767435746973,
+  "balance_error_mm": 3.767819389821625e-12,
+  "peak_theta": 0.029482812155417176
+ },
+ "B. Fine over coarse firn | richards": {
+  "arrival_day": 3.670837837161203,
+  "stored_above_1p2m_at_day10_mm": 60.09855129933548,
+  "outflow_mm": 162.52061140052436,
+  "inflow_mm": 199.9292705597682,
+  "balance_error_mm": -0.05416558034288671,
+  "peak_theta": 0.45830483043263803
+ },
+ "B. Fine over coarse firn | gravity": {
+  "arrival_day": 1.5969521105849755,
+  "stored_above_1p2m_at_day10_mm": 18.383247031468358,
+  "outflow_mm": 195.9539585984069,
+  "inflow_mm": 199.99965373596734,
+  "balance_error_mm": -9.922618282587337e-13,
+  "peak_theta": 0.03546707138881534
+ },
+ "C. Ice layer at 1.2 m | richards": {
+  "arrival_day": null,
+  "stored_above_1p2m_at_day10_mm": 173.5905432161972,
+  "outflow_mm": 56.90165340623295,
+  "inflow_mm": 199.99091853103016,
+  "balance_error_mm": -6.438336938585643e-05,
+  "peak_theta": 0.4583424209378408
+ },
+ "C. Ice layer at 1.2 m | gravity": {
+  "arrival_day": null,
+  "stored_above_1p2m_at_day10_mm": 191.5474868970948,
+  "outflow_mm": 9.253723590885611,
+  "inflow_mm": 199.99999392724368,
+  "balance_error_mm": 2.0594637106796654e-11,
+  "peak_theta": 0.4583424209378408
+ }
+}
